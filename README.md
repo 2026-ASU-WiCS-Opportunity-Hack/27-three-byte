@@ -1,3 +1,5 @@
+Access the Application: http://opportunity-hack-26.vercel.app/
+
 # Nonprofit Client & Case Management Platform
 
 A lightweight, AI-powered client and case management web application built for small nonprofits. Track clients, log services, and report outcomes — all in one place, for under $30/month.
